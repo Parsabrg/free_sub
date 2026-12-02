@@ -155,6 +155,16 @@
       "tag": "🇺🇸 US-11 | VLESS-WS-TLS"
     },
     {
+      "protocol": "socks",
+      "settings": {
+        "address": "144.225.47.25",
+        "port": 42000,
+        "user": "DJy1T0dt",
+        "pass": "sZnD8GTz"
+      },
+      "tag": "🇲🇽 MX-02 | SOCKS5"
+    },
+    {
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -531,6 +541,14 @@
       "tag": "🇸🇬 SG-02 | VLESS-REALITY"
     },
     {
+      "protocol": "socks",
+      "settings": {
+        "address": "172.104.210.252",
+        "port": 1080
+      },
+      "tag": "🇺🇸 US-04 | SOCKS5"
+    },
+    {
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -555,12 +573,301 @@
       "tag": "🇹🇭 TH-16 | SOCKS5"
     },
     {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "188.225.38.82",
+            "port": 443,
+            "users": [
+              {
+                "id": "774c9b17-929d-464a-bff6-08fa22cc5742",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "origin.dgmasterai.org",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2",
+            "http/1.1"
+          ]
+        },
+        "grpcSettings": {
+          "serviceName": "rpc.v2.ObjectService",
+          "multiMode": false
+        }
+      },
+      "tag": "🇷🇺 RU-02 | VLESS-GRPC-TLS"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.89.60.132",
+            "port": 443,
+            "users": [
+              {
+                "id": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "show": false,
+          "serverName": "bampersklad-20261130.autorazbor.org",
+          "publicKey": "XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU",
+          "shortId": "6ba85179",
+          "fingerprint": "firefox",
+          "spiderX": "/"
+        }
+      },
+      "tag": "🇦🇱 AL-02 | VLESS-REALITY"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "144.31.174.14",
+            "port": 2083,
+            "users": [
+              {
+                "id": "1ffae130-e98a-468a-801c-326c7dcf91fc",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "onecloudstream.com",
+          "fingerprint": "firefox",
+          "alpn": [
+            "http/1.1"
+          ]
+        },
+        "wsSettings": {
+          "path": "/vless-ws"
+        }
+      },
+      "tag": "🇺🇸 US-06 | VLESS-WS-TLS"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "18.171.57.116",
+            "port": 443,
+            "method": "2022-blake3-chacha20-poly1305",
+            "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+          }
+        ]
+      },
+      "tag": "🇬🇧 GB-02 | SS"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.38.198.73",
+            "port": 443,
+            "users": [
+              {
+                "id": "3a28b401-2b8b-4567-b1ff-ab25f146902d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "trt2.mobileemdad.top",
+          "fingerprint": "chrome"
+        }
+      },
+      "tag": "🇮🇷 IR-07 | VLESS-TLS"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "91.98.111.253",
+            "port": 8080,
+            "users": [
+              {
+                "id": "3a28b401-2b8b-4567-b1ff-ab25f146902d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "show": false,
+          "serverName": "tgju.org",
+          "publicKey": "tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc",
+          "shortId": "eb11f7630faaaf60",
+          "fingerprint": "firefox",
+          "spiderX": "/"
+        }
+      },
+      "tag": "🇩🇪 DE-09 | VLESS-REALITY"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "35.177.114.252",
+            "port": 443,
+            "method": "2022-blake3-chacha20-poly1305",
+            "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+          }
+        ]
+      },
+      "tag": "🇬🇧 GB-03 | SS"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.38.198.109",
+            "port": 443,
+            "users": [
+              {
+                "id": "3a28b401-2b8b-4567-b1ff-ab25f146902d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "show": false,
+          "serverName": "play.google.com",
+          "publicKey": "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ",
+          "shortId": "e8f4426268c05621",
+          "fingerprint": "firefox",
+          "spiderX": "/"
+        }
+      },
+      "tag": "🇮🇷 IR-11 | VLESS-REALITY"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "62.238.0.103",
+            "port": 443,
+            "users": [
+              {
+                "id": "3a28b401-2b8b-4567-b1ff-ab25f146902d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "show": false,
+          "serverName": "graphs.4cdn.de",
+          "publicKey": "tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc",
+          "shortId": "eb11f7630faaaf60",
+          "fingerprint": "edge",
+          "spiderX": "/"
+        }
+      },
+      "tag": "🇫🇮 FI-04 | VLESS-REALITY"
+    },
+    {
       "protocol": "socks",
       "settings": {
         "address": "45.61.188.134",
         "port": 44499
       },
       "tag": "🇺🇸 US-07 | SOCKS5"
+    },
+    {
+      "protocol": "socks",
+      "settings": {
+        "address": "109.66.136.234",
+        "port": 62000,
+        "user": "r3ZzP8WW",
+        "pass": "zdnivBaI"
+      },
+      "tag": "🇹🇭 TH-05 | SOCKS5"
+    },
+    {
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.245.106.236",
+            "port": 23567,
+            "users": [
+              {
+                "id": "94b804fa-f7f0-4105-9544-ec667c876bee",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none",
+        "tcpSettings": {
+          "header": {
+            "type": "http",
+            "request": {
+              "path": [
+                "/x"
+              ],
+              "headers": {}
+            }
+          }
+        }
+      },
+      "tag": "🇺🇸 US-08 | VMESS"
     }
   ]
 }
