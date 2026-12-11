@@ -1,27 +1,21 @@
 {
   "mode": "health",
-  "health": "ok",
+  "health": "expired_or_empty",
   "tested_on": "operator network; local Xray",
-  "source_retained_24h": {
-    "Bahemmat": 1,
-    "gh:indelingDanil/MyAppVPN-subs": 1
-  },
+  "source_retained_24h": {},
   "xray_version": "Xray 26.3.27 (Xray, Penetrates Everything.) d2758a0 (go1.26.1 windows/amd64)",
   "source_status": {},
-  "unique_selected_for_test": 602,
+  "unique_selected_for_test": 21,
   "first_pass": {
-    "OSError": 32,
-    "TimeoutError": 350,
-    "VideoVerificationFailed": 47,
-    "ConnectionResetError": 97,
-    "CandidateDeadline": 34,
-    "SSLEOFError": 40,
-    "pass": 1,
+    "OSError": 1,
+    "TimeoutError": 17,
+    "VideoVerificationFailed": 1,
+    "ConnectionResetError": 1,
     "SSLError": 1
   },
   "second_pass": {},
   "list_limit": null,
-  "working_this_run": 1,
+  "working_this_run": 0,
   "health_interval_seconds": 14400,
   "discovery_interval_seconds": 14400,
   "resting_skipped": 0,
@@ -31,78 +25,43 @@
   "first_pass_timeout_seconds": 30,
   "screen_network_timeout_seconds": null,
   "verification_timeout_seconds": 30,
-  "failure_reason": null,
+  "failure_reason": "No current verified transfer; previous nodes age normally",
   "video_mirrors": {
     "interactive-examples.mdn.mozilla.net": {
-      "timeout": 47,
-      "pass": 1
+      "timeout": 1
     },
     "media.w3.org": {
-      "timeout": 47
+      "timeout": 1
     }
   },
   "schema": 2,
-  "generated_epoch": 1796748069.1704726,
-  "generated_utc": "2026-12-08T16:41:09+00:00",
-  "published": 1,
-  "nodes": [
-    {
-      "id": "272901e5273e201d0be33bd76d38077894ea1b220317bdb15977d593e11ec776",
-      "name": "🇹🇭 TH-03 | SOCKS5",
-      "rank": 1,
-      "protocol": "socks",
-      "country_code": "TH",
-      "endpoint_ip": "103.14.164.30",
-      "last_success_epoch": 1796747525.8431146,
-      "expires_epoch": 1796769125.8431146,
-      "success_rate": 0.8051,
-      "latency_ms": 2261.3,
-      "jitter_ms": 720.3,
-      "body_bytes": 132230,
-      "transfer_kbps_estimate": 233.9,
-      "full_size": true,
-      "video_host": "interactive-examples.mdn.mozilla.net",
-      "video_bytes": 131072,
-      "video_ms": 2621.5,
-      "verified_this_run": true,
-      "stream_segments": 8,
-      "stream_kbps": 394.3,
-      "stream_start_ms": 2621.5,
-      "stream_stalls": 7,
-      "stream_error": "",
-      "udp": null,
-      "ipv6": null,
-      "youtube_played": null,
-      "youtube_error": ""
-    }
-  ],
+  "generated_epoch": 1797005517.8670244,
+  "generated_utc": "2026-12-11T16:11:57+00:00",
+  "published": 0,
+  "nodes": [],
   "flag_definition": "IP pinned for the successful proxy connection; may be CDN ingress, not exit",
   "recommended_client_refresh_seconds": 3600,
   "node_ttl_seconds": 21600,
-  "compact_ids": [
-    "272901e5273e201d0be33bd76d38077894ea1b220317bdb15977d593e11ec776"
-  ],
-  "pinned_ids": [
-    "272901e5273e201d0be33bd76d38077894ea1b220317bdb15977d593e11ec776"
-  ],
+  "compact_ids": [],
+  "pinned_ids": [],
   "run_comparison": {
-    "previous_generated_epoch": 1796733155.869558,
+    "previous_generated_epoch": 1796748069.1704726,
     "previous_mode": "health",
     "published_delta": -1,
     "working_this_run_delta": -1,
     "video_mirrors": {
       "interactive-examples.mdn.mozilla.net": {
-        "attempts_delta": 40,
+        "attempts_delta": -47,
         "outcome_deltas": {
           "pass": -1,
-          "timeout": 41
+          "timeout": -46
         },
-        "pass_rate_delta_pp": -22.9
+        "pass_rate_delta_pp": -2.1
       },
       "media.w3.org": {
-        "attempts_delta": 41,
+        "attempts_delta": -46,
         "outcome_deltas": {
-          "timeout": 41
+          "timeout": -46
         },
         "pass_rate_delta_pp": 0.0
       }
