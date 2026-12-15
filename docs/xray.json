@@ -53,6 +53,118 @@
         "pass": "ao3W5ZML"
       },
       "tag": "🇹🇭 TH-03 | SOCKS5"
+    },
+    {
+      "protocol": "hysteria",
+      "settings": {
+        "version": 2,
+        "address": "hhhhh.apruxdomain.lol",
+        "port": 443
+      },
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "hhhhh.apruxdomain.lol",
+          "alpn": [
+            "h3"
+          ]
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "t2lvBYjIC4MotWkAiOwURbQKd25rtE3O"
+        },
+        "finalmask": {
+          "udp": [
+            {
+              "type": "salamander",
+              "settings": {
+                "password": "qtcRpbf5MPDoZwa2cjpDv5c3"
+              }
+            }
+          ]
+        }
+      },
+      "tag": "🇩🇪 DE-02 | HYSTERIA2-TLS"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "82.47.142.9",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "tag": "🇭🇷 HR-01 | SS"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "31.77.75.78.sslip.io",
+            "port": 8388,
+            "method": "2022-blake3-aes-256-gcm",
+            "password": "Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8="
+          }
+        ]
+      },
+      "tag": "🇵🇱 PL-01 | SS"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "161.123.241.15",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "tag": "🇬🇧 GB-01 | SS"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "87.83.235.9",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "tag": "🇪🇬 EG-01 | SS"
+    },
+    {
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "guangzhou.ednovas.life",
+            "port": 22222,
+            "users": [
+              {
+                "id": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "🇨🇳 CN-01 | VMESS"
     }
   ]
 }
