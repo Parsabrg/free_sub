@@ -1,16 +1,6 @@
 {
   "outbounds": [
     {
-      "protocol": "socks",
-      "settings": {
-        "address": "203.84.138.59",
-        "port": 62000,
-        "user": "9tcjLp2W",
-        "pass": "RRWtX6XP"
-      },
-      "tag": "🇮🇩 ID-01 | SOCKS5"
-    },
-    {
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -29,34 +19,6 @@
       "settings": {
         "servers": [
           {
-            "address": "15.237.51.158",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-          }
-        ]
-      },
-      "tag": "🇫🇷 FR-01 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "38.121.43.209",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇺🇸 US-13 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
             "address": "38.121.43.58",
             "port": 19999,
             "method": "aes-256-gcm",
@@ -65,20 +27,6 @@
         ]
       },
       "tag": "🇺🇸 US-18 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "51.44.163.64",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-          }
-        ]
-      },
-      "tag": "🇫🇷 FR-02 | SS"
     },
     {
       "protocol": "shadowsocks",
@@ -113,20 +61,6 @@
       "settings": {
         "servers": [
           {
-            "address": "unite.zqpm.ir",
-            "port": 1080,
-            "method": "aes-256-gcm",
-            "password": "FhqqplYxriX1D0CCLdLXREj3txcGuitk"
-          }
-        ]
-      },
-      "tag": "🇺🇸 US-28 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
             "address": "67.220.73.139",
             "port": 19999,
             "method": "aes-256-gcm",
@@ -135,20 +69,6 @@
         ]
       },
       "tag": "🇺🇸 US-29 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "38.128.66.242",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇺🇸 US-30 | SS"
     },
     {
       "protocol": "shadowsocks",
@@ -200,12 +120,13 @@
       "settings": {
         "vnext": [
           {
-            "address": "beta.altheora.ir",
-            "port": 42188,
+            "address": "5.231.240.131",
+            "port": 2087,
             "users": [
               {
-                "id": "d949a7c5-9732-49a8-9433-90322b6f9a33",
-                "encryption": "mlkem768x25519plus.native.0rtt.tYoZ5dtMVbfYxR8Tr7vgqmQb5Q340ZcDY5MWL6389Rk"
+                "id": "11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
@@ -216,51 +137,14 @@
         "security": "reality",
         "realitySettings": {
           "show": false,
-          "serverName": "aparat.com",
-          "publicKey": "wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI",
-          "shortId": "913ba29b511713ad",
+          "serverName": "storage.yandex.ru",
+          "publicKey": "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4",
+          "shortId": "9f3c71a2b8d4e5f6",
           "fingerprint": "chrome",
           "spiderX": "/"
         }
       },
-      "tag": "🇮🇷 IR-02 | VLESS-REALITY"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "img.tworiverssoftware.com",
-            "port": 3320,
-            "users": [
-              {
-                "id": "T@ELEGRAM-ID-conf0088",
-                "encryption": "mlkem768x25519plus.native.0rtt.s6hmKJZUq4ZDJaKVFap3elJfKjjqLyHxqh9TMC_jFRc"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none",
-        "tcpSettings": {
-          "header": {
-            "type": "http",
-            "request": {
-              "path": [
-                "/"
-              ],
-              "headers": {
-                "Host": [
-                  "freshcrawl.com"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "tag": "🇫🇮 FI-01 | VLESS"
+      "tag": "🇳🇱 NL-12 | VLESS-REALITY"
     },
     {
       "protocol": "shadowsocks",
@@ -295,201 +179,6 @@
       "settings": {
         "servers": [
           {
-            "address": "93.177.115.72",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇪🇸 ES-02 | SS"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "74m6p37e.easyiran.org",
-            "port": 8443,
-            "users": [
-              {
-                "id": "849b0eac-dbdb-42a5-9812-d6e8f8e142f7",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "74m6p37e.easyiran.org",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "74m6p37e.easyiran.org"
-          }
-        }
-      },
-      "tag": "🇸🇪 SE-02 | VLESS-WS-TLS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "82.153.233.27",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇬🇧 GB-08 | SS"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "5.231.240.131",
-            "port": 2087,
-            "users": [
-              {
-                "id": "11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "show": false,
-          "serverName": "storage.yandex.ru",
-          "publicKey": "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4",
-          "shortId": "9f3c71a2b8d4e5f6",
-          "fingerprint": "chrome",
-          "spiderX": "/"
-        }
-      },
-      "tag": "🇳🇱 NL-12 | VLESS-REALITY"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "78.105.114.18",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇨🇴 CO-01 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "40.27.216.54",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇺🇸 US-33 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "93.177.115.90",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇪🇸 ES-03 | SS"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "main.ragnarok-it.ru",
-            "port": 8444,
-            "users": [
-              {
-                "id": "5e310fae-5cf6-4643-b6a2-953717cd35e8",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "show": false,
-          "serverName": "anima.ragnarok-it.ru",
-          "publicKey": "aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM",
-          "shortId": "565fe1",
-          "fingerprint": "edge",
-          "spiderX": "/"
-        }
-      },
-      "tag": "🇩🇪 DE-04 | VLESS-REALITY"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "63.178.67.80",
-            "port": 1001,
-            "method": "chacha20-ietf-poly1305",
-            "password": "nmtOuvE4AyX1vXI7Sos2FA"
-          }
-        ]
-      },
-      "tag": "🇩🇪 DE-05 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "216.152.149.171",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇺🇸 US-34 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
             "address": "172.111.36.64",
             "port": 19999,
             "method": "aes-256-gcm",
@@ -518,14 +207,42 @@
       "settings": {
         "servers": [
           {
-            "address": "15.237.247.48",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+            "address": "87.82.61.45",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
       },
-      "tag": "🇫🇷 FR-03 | SS"
+      "tag": "🇬🇧 GB-12 | SS"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "178.92.58.54",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "tag": "🇫🇷 FR-04 | SS"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "93.177.115.90",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "tag": "🇪🇸 ES-03 | SS"
     },
     {
       "protocol": "shadowsocks",
@@ -560,20 +277,6 @@
       "settings": {
         "servers": [
           {
-            "address": "172.99.190.228",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇬🇧 GB-10 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
             "address": "38.114.120.172",
             "port": 19999,
             "method": "aes-256-gcm",
@@ -588,104 +291,6 @@
       "settings": {
         "servers": [
           {
-            "address": "217.217.212.45",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇳🇱 NL-14 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "93.177.115.99",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇪🇸 ES-04 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "178.92.58.54",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇫🇷 FR-04 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "64.204.147.252",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇩🇪 DE-07 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "87.82.61.45",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "🇬🇧 GB-12 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "130.49.189.158",
-            "port": 43558,
-            "method": "chacha20-ietf-poly1305",
-            "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
-          }
-        ]
-      },
-      "tag": "🇦🇱 AL-02 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "130.49.189.158",
-            "port": 43558,
-            "method": "chacha20-ietf-poly1305",
-            "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
-          }
-        ]
-      },
-      "tag": "🇦🇱 AL-03 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
             "address": "3.254.102.136",
             "port": 443,
             "method": "2022-blake3-chacha20-poly1305",
@@ -694,20 +299,6 @@
         ]
       },
       "tag": "🇮🇪 IE-02 | SS"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "176.34.155.68",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-          }
-        ]
-      },
-      "tag": "🇮🇪 IE-07 | SS"
     },
     {
       "protocol": "shadowsocks",
